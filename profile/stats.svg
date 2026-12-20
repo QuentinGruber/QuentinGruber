@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Quentin Gruber, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 259, Total Commits  : 28257, Total PRs: 1385, Total PRs Merged: 1110, Merged PRs Percentage: 80.14, Total PRs Reviewed: 66, Total Issues: 894, PRs Commented: 694, PRs Reviewed: 617, Issues Commented: 183, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 259, Total Commits  : 28275, Total PRs: 1386, Total PRs Merged: 1111, Merged PRs Percentage: 80.16, Total PRs Reviewed: 66, Total Issues: 894, PRs Commented: 694, PRs Reviewed: 617, Issues Commented: 183, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 16.505808033738077;
+        stroke-dashoffset: 16.505808028151666;
       }
     }
   
@@ -232,7 +232,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >80.14 %</text>
+      >80.16 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
